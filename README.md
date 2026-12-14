@@ -114,7 +114,7 @@ All validation, transport, JSON, and non-2xx HTTP failures raise `exn:fail:autot
 ## Development & Testing
 
 ```bash
-raco pkg install --auto --batch --name autotouch ./
+raco pkg install --auto --batch --name autotouch
 raco test autotouch/tests.rkt
 raco setup --check-pkg-deps autotouch
 ```

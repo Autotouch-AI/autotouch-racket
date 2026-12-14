@@ -27,7 +27,7 @@ jobs:
           version: stable
 
       - name: Install package locally
-        run: raco pkg install --auto --batch --name autotouch ./
+        run: raco pkg install --auto --batch --name autotouch
 
       - name: Run RackUnit test suite
         run: raco test autotouch/tests.rkt
