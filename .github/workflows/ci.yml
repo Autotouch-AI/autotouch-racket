@@ -1,0 +1,36 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  test:
+    name: Racket tests and package check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Racket
+        uses: Bogdanp/setup-racket@v1.11
+        with:
+          architecture: x64
+          distribution: full
+          variant: CS
+          version: stable
+
+      - name: Install package locally
+        run: raco pkg install --auto --batch --name autotouch ./
+
+      - name: Run RackUnit test suite
+        run: raco test autotouch/tests.rkt
+
+      - name: Check package dependencies
+        run: raco setup --check-pkg-deps autotouch
