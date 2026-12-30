@@ -1,6 +1,6 @@
 # Autotouch AI — Official Racket SDK
 
-[Autotouch](https://www.autotouch.ai) is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve every email and message before it goes out, and have the conversations.
+[Autotouch](https://www.autotouch.ai) is the outbound harness that puts account research, buying signals, verified emails and mobile numbers, multichannel sequences, a parallel dialer (up to 6 lines at once), and a unified inbox in one workspace—so both AI agents and reps work from the full context, whether you automate outreach or keep rep approval in the loop.
 
 This repository provides the official Racket client SDK for the Autotouch Developer REST API (`https://app.autotouch.ai/api`), packaged for the [Racket Package Catalog](https://pkgs.racket-lang.org).
 
